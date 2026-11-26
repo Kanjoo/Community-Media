@@ -6,31 +6,171 @@
       name="viewport"
       content="width=device-width, initial-scale=1, viewport-fit=cover"
     />
-    <title>Community Radio</title>
-    <link rel="stylesheet" href="css/style.css" />
+    <title>Otjiwaṋa Radio</title>
+    <link rel="stylesheet" href="/assets/css/style.css" />
     <meta
       name="description"
-      content="Community Media is community radio and Podcast telling local stories and news."
+      content="Otjiwaṋa Radio is a community radio station broadcasting in Otjiherero and English, serving Otjiwaṋa with cultural programming and driving the Otjiwaṋa Economic Foundation strategy, creating value and social impact."
     />
+
+    <meta property="og:url" content="https://radio.otjiwana.community/" />
+    <meta property="og:title" content="Otjiwaṋa Radio" />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:description"
+      content="Otjiwaṋa Radio is a community radio station broadcasting in Otjiherero and English, serving Otjiwaṋa with cultural programming and driving the Otjiwaṋa Economic Foundation strategy, creating value and social impact."
+    />
+    <meta
+      property="og:image"
+      content="https://radio.otjiwana.community/icon.png"
+    />
+    <!-- Empty for decorative images. -->
+    <meta property="og:image:alt" content="" />
+
+    <link rel="icon" href="favicon-32x32.png" sizes="" />
+    <link rel="icon" href="/icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+
+    <link rel="manifest" href="site.webmanifest" />
+    <meta name="theme-color" content="#fafafa" />
+
+    <link rel="stylesheet" href="test.css" />
   </head>
+
   <body>
     <div class="container">
-      <header>
-        <h1>Community Media</h1>
-        <p>Your local soundscape!</p>
-      </header>
-      <main>
-        <section class="player">
-          <h2>Now Playing</h2>
-          <audio controls autoplay>
-            <source
-              src="https://your-stream-url-here/stream"
-              type="audio/mpeg"
-            />
-            Your browser does not support the audio element.
-          </audio>
-        </section>
-      </main>
+      <div class="hero">
+        <header class="site-header">
+          <a href="test.html"
+            ><img
+              class="logo"
+              src="../static/images/Otjiwaṋa_Media-Logo.png"
+              alt="Otjiwaṋa_Media-Logo"
+          /></a>
+          <div class="header-text">
+            <h1>Otjiwaṋa Radio</h1>
+            <p id="tagline">Mai zuvaka kouye!</p>
+            <div class="live-indicator">
+              <span class="dot"></span>
+              <span class="label">LIVE</span>
+            </div>
+          </div>
+        </header>
+        <main class="main-content">
+          <section class="player">
+            <h2>Now Playing</h2>
+            <audio controls autoplay>
+              <source
+                src="https://your-stream-url-here/stream"
+                type="audio/mpeg"
+              />
+              Your browser does not support the audio element.
+            </audio>
+          </section>
+        </main>
+      </div>
+      <section class="programme-highlights slide">
+        <div class="slide-text">
+          <span class="line line-big">Otjiwaṋa Radio</span>
+          <span class="line line-small">Praise n Worship Sunday!</span>
+        </div>
+        <div class="slide-text">
+          <span class="line line-big">Enyungu-huka!</span>
+          <span class="line line-small"
+            >Ongumbiro yomupwee, Breakfast Power Show</span
+          >
+        </div>
+        <div class="slide-text">
+          <span class="line line-big">Community Notice Board</span>
+          <span class="line line-small">Omatjivisiro, Magazine programme</span>
+        </div>
+        <div class="slide-text">
+          <span class="line line-big">Winding down the day...</span>
+          <span class="line line-small">Apehara, Tepa!, Podcast hour</span>
+        </div>
+        <div class="slide-text">
+          <span class="line line-big">Ohinga-uṱuku?</span>
+          <span class="line line-small"
+            >Ozombinika, Classical Music Playlist</span
+          >
+        </div>
+      </section>
+      <section class="radio-programming">
+        <picture class="schedule-lhs-sidebar">
+          <source
+            type="image/avif"
+            srcset="
+              ../static/resized/Mobile_listener1-480.avif   480w,
+              ../static/resized/Mobile_listener1-800.avif   800w,
+              ../static/resized/Mobile_listener1-1200.avif 1200w
+            "
+            sizes="(max-width: 600px) 100vw, 300px"
+          />
+
+          <source
+            type="image/webp"
+            srcset="
+              ../static/resized/Mobile_listener1-480.webp   480w,
+              ../static/resized/Mobile_listener1-800.webp   800w,
+              ../static/resized/Mobile_listener1-1200.webp 1200w
+            "
+            sizes="(max-width: 600px) 100vw, 300px"
+          />
+
+          <img
+            src="../static/resized/Mobile_listener1-800.jpg"
+            srcset="
+              ../static/resized/Mobile_listener1-480.jpg   480w,
+              ../static/resized/Mobile_listener1-800.jpg   800w,
+              ../static/resized/Mobile_listener1-1200.jpg 1200w
+            "
+            sizes="(max-width: 600px) 100vw, 300px"
+            alt="Description"
+            loading="lazy"
+          />
+        </picture>
+        <div class="radio-schedule">
+          <table>
+            <caption>
+              Otjiwaṋa Radio generic programming schedule
+            </caption>
+            <thead>
+              <tr>
+                <th>Segment</th>
+                <th>Time-block</th>
+                <th>Shows</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Morning</td>
+                <td>6am-10am</td>
+                <td>Yeuka Tjiwaṋa</td>
+              </tr>
+              <tr>
+                <td>Midday</td>
+                <td>10am-2pm</td>
+                <td>Magazine, Notice board</td>
+              </tr>
+              <tr>
+                <td>Afternoon</td>
+                <td>2pm-6pm</td>
+                <td>Youth, Drive-time</td>
+              </tr>
+              <tr>
+                <td>Evening</td>
+                <td>6pm-10pm</td>
+                <td>Family time</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+      <footer class="site-footer">
+        <nav class="footernav"></nav>
+        <p id="copy"><small>&copy; 2026 All rights reserved.</small></p>
+      </footer>
+      <script src="js/app.js"></script>
     </div>
   </body>
 </html>

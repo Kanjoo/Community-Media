@@ -287,7 +287,7 @@ body {
   min-height: 100vh;
 }
 .hero {
-  background-image: url("../static/resized/loggawiggler-satellite-dishes-43232-480.jpg");
+  background-image: url("../assets/images/loggawiggler-satellite-dishes-43232-480.jpg");
   background-repeat: no-repeat;
 }
 

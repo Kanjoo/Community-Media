@@ -296,6 +296,10 @@ body {
   text-align: center;
   padding: 0.5rem;
 }
+.socials {
+  display: inline-flex;
+  margin: 0.5rem;
+}
 .site-header {
   display: flex;
   flex-direction: column;

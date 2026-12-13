@@ -50,8 +50,8 @@ function App() {
               <h2>Now Playing</h2>
               <audio controls autoplay>
                 <source
-                  src="https://your-stream-url-here/stream"
-                  type="audio/mpeg"
+                  src="https://azuracast.esere100yrs.net/public/otjiwa%E1%B9%8Ba_radio"
+                  type="audio/aac"
                 />
                 Your browser does not support the audio element.
               </audio>

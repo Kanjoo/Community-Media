@@ -287,7 +287,7 @@ body {
   min-height: 100vh;
 }
 .hero {
-  background-image: url("../assets/images/loggawiggler-satellite-dishes-43232-480.jpg");
+  background-image: url("assets/images/loggawiggler-satellite-dishes-43232-480.jpg");
   background-repeat: no-repeat;
 }
 .site-notification {
@@ -319,15 +319,6 @@ body {
   display: block;
   width: clamp(70px, 12vw, 120px);
   height: auto;
-}
-
-.eyebrow {
-  margin: 0 0 0 0.2rem;
-  font-size: clamp(0.6rem, 1.1vw, 0.9rem);
-  font-weight: 400;
-  color: black;
-  text-transform: uppercase;
-  opacity: 0.8;
 }
 
 .header-text {

@@ -5,12 +5,12 @@
   --line: #dce3e5;
   --surface: #ffffff;
   --page: #f3f6f5;
-  --brand: #176b59;
-  --brand-dark: #105344;
+  --brand: #017f36;
+  --brand-dark: #004300;
   --soft: #eaf4f0;
   --warning: #fff8e8;
   --warning-line: #ead8a7;
-  --danger: #a52a2a;
+  --danger: #fe1618;
   font-family: Lato, Arial, sans-serif;
 }
 * { box-sizing: border-box; }

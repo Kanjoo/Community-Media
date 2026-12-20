@@ -36,7 +36,7 @@ function App() {
               />
             </a>
             <div class="header-text">
-              <p class="eyebrow">Otjiwana Economic Foundation media project</p>
+              <p class="eyebrow">Otjiwaṋa media project</p>
               <h1>Otjiwaṋa Radio</h1>
               <p id="tagline">Mai zuvaka kouye!</p>
               <div class="live-indicator">

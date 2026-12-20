@@ -287,24 +287,38 @@ body {
   min-height: 100vh;
 }
 .hero {
-  background-image: url("assets/images/loggawiggler-satellite-dishes-43232-480.jpg");
+  background-image: url("../assets/images/loggawiggler-satellite-dishes-43232-480.jpg");
   background-repeat: no-repeat;
 }
 .site-notification {
   background-color: #800000;
-  color: #fff;
-  text-align: center;
-  padding: 0.5rem;
+}
+.site-notification--card {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: clamp(0.65rem, 2vw, 1rem);
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: clamp(0.5rem, 2vw, 1rem);
 }
 
-.site-notification button {
-  display: inline-block;
+.site-notification--card button {
+  padding: clamp(0.5rem, 2vw, 1rem) clamp(0.875rem, 1.5vw, 1rem);
+  font-size: clamp(0.875rem, 1.5vw, 1rem);
+  border: none;
+  border-radius: 0.4rem;
+  cursor: pointer;
   color: goldenrod;
-  text-decoration: none;
 }
 .socials {
-  display: inline-flex;
-  margin: 0.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.socials img {
+  width: clamp(24px, 3vw, 28px);
+  height: auto;
 }
 .site-header {
   display: flex;
@@ -335,6 +349,14 @@ body {
   line-height: 1.2;
   font-size: clamp(1.4rem, 3.5vw, 2.2rem);
   color: #800000;
+}
+.eyebrow {
+  font-weight: 300;
+  margin: 0;
+  padding: 0.05rem;
+  line-height: 1;
+  font-size: clamp(0.9rem, 2vw, 1rem);
+  color: #008400;
 }
 
 #tagline {
@@ -559,7 +581,7 @@ footer {
   }
   .hero {
     grid-column: 1/-1;
-    background-image: url("../static/resized/loggawiggler-satellite-dishes-43232-800.jpg");
+    background-image: url("../assets/images/loggawiggler-satellite-dishes-43232-800.jpg");
     background-repeat: no-repeat;
   }
   .site-header {

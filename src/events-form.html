@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Submit a community event to Otjiwaṋa Radio.">
+  <title>Submit an event | Otjiwaṋa Radio</title>
+  <link rel="stylesheet" href="./style/events-form.css">
+  <script src="./scripts/events-form.js" defer></script>
+</head>
+<body>
+  <main class="page">
+    <header class="page-header">
+      <a class="back-link" href="./index.html">← Otjiwaṋa Radio</a>
+      <p class="eyebrow">Otjiwaṋa Radio · Community</p>
+      <h1>List your event</h1>
+      <p>Share a community event with Otjiwaṋa Radio listeners. Free community listings and paid promotional options are available. Every submission is reviewed before publication.</p>
+    </header>
+
+    <form id="eventForm" class="event-form" novalidate>
+      <section class="form-section" aria-labelledby="listing-heading">
+        <div class="section-heading">
+          <span class="step">1</span>
+          <div><h2 id="listing-heading">Choose your listing type</h2>
+            <p>Your selection controls which promotional and payment details are required.</p></div>
+        </div>
+
+        <fieldset class="listing-options">
+          <legend class="visually-hidden">Listing type</legend>
+          <label class="listing-card">
+            <input type="radio" name="listingType" value="free" checked>
+            <span class="card-content">
+              <strong>Free community listing</strong>
+              <span>For community groups, charities, non-profits and public-interest events.</span>
+              <span class="price">Free</span>
+            </span>
+          </label>
+          <label class="listing-card">
+            <input type="radio" name="listingType" value="paid">
+            <span class="card-content">
+              <strong>Paid promotion</strong>
+              <span>For organisations that want additional visibility for an event.</span>
+              <span class="price">Paid packages</span>
+            </span>
+          </label>
+        </fieldset>
+
+        <div id="freeInfo" class="notice">
+          Free listings receive a standard event page after editorial approval. Free listing eligibility is checked by the Otjiwaṋa Radio team.
+        </div>
+
+        <div id="paidFields" class="conditional-panel" hidden>
+          <h3>Choose a promotion package</h3>
+          <p class="hint">The prices below are placeholders. Set your actual prices and currency before publishing this form.</p>
+          <div class="package-grid">
+            <label class="package-card">
+              <input type="radio" name="package" value="standard">
+              <span><strong>Standard</strong><small>Standard event listing with a promoted label.</small><b data-price="standard">Price to be set</b></span>
+            </label>
+            <label class="package-card">
+              <input type="radio" name="package" value="featured">
+              <span><strong>Featured</strong><small>Enhanced placement in the events area.</small><b data-price="featured">Price to be set</b></span>
+            </label>
+            <label class="package-card">
+              <input type="radio" name="package" value="premium">
+              <span><strong>Premium</strong><small>Priority placement and additional promotional exposure, subject to agreement.</small><b data-price="premium">Price to be set</b></span>
+            </label>
+          </div>
+          <p class="hint">A paid listing is not published automatically. The team reviews the event, confirms the package and verifies payment before final approval.</p>
+        </div>
+      </section>
+
+      <section class="form-section" aria-labelledby="event-heading">
+        <div class="section-heading">
+          <span class="step">2</span>
+          <div><h2 id="event-heading">Event details</h2><p>Tell listeners what is happening.</p></div>
+        </div>
+
+        <div class="field">
+          <label for="eventName">Event name <span class="required">*</span></label>
+          <input id="eventName" name="eventName" type="text" maxlength="120" required placeholder="e.g. Community cultural festival">
+        </div>
+
+        <div class="field">
+          <label for="description">Event description <span class="required">*</span></label>
+          <textarea id="description" name="description" rows="5" maxlength="3000" required placeholder="Describe the event, who it is for and what visitors can expect."></textarea>
+          <div class="field-meta"><span>Maximum 3,000 characters.</span><span id="descriptionCount">0 / 3000</span></div>
+        </div>
+
+        <div class="field-grid">
+          <div class="field">
+            <label for="category">Event category <span class="required">*</span></label>
+            <select id="category" name="category" required>
+              <option value="">Choose a category</option>
+              <option>Arts and culture</option><option>Community</option><option>Education and training</option>
+              <option>Family and children</option><option>Fundraising and charity</option><option>Health and wellbeing</option>
+              <option>Music and entertainment</option><option>Religion and faith</option><option>Sport and recreation</option>
+              <option>Business and networking</option><option>Other</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="audience">Who is the event for?</label>
+            <select id="audience" name="audience">
+              <option value="">Select if relevant</option><option>Everyone</option><option>Families</option>
+              <option>Children and young people</option><option>Adults</option><option>Community members</option>
+              <option>Members / invited guests</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="field-grid">
+          <div class="field"><label for="startDate">Start date <span class="required">*</span></label><input id="startDate" name="startDate" type="date" required></div>
+          <div class="field"><label for="endDate">End date</label><input id="endDate" name="endDate" type="date"></div>
+          <div class="field"><label for="startTime">Start time</label><input id="startTime" name="startTime" type="time"></div>
+          <div class="field"><label for="endTime">End time</label><input id="endTime" name="endTime" type="time"></div>
+        </div>
+        <label class="check-line"><input id="dateTbc" name="dateTbc" type="checkbox"> The date or time is still to be confirmed</label>
+
+        <div class="field">
+          <label for="venue">Venue / location <span class="required">*</span></label>
+          <input id="venue" name="venue" type="text" maxlength="180" required placeholder="Venue name, town or community">
+        </div>
+        <div class="field-grid">
+          <div class="field"><label for="address">Street address / directions</label><input id="address" name="address" type="text" maxlength="250" placeholder="Optional directions or full address"></div>
+          <div class="field"><label for="onlineUrl">Online event link</label><input id="onlineUrl" name="onlineUrl" type="url" placeholder="https://…"></div>
+        </div>
+
+        <div class="field-grid">
+          <div class="field"><label for="priceInfo">Admission / ticket price</label><input id="priceInfo" name="priceInfo" type="text" maxlength="100" placeholder="e.g. Free, £5, donations welcome"></div>
+          <div class="field"><label for="bookingUrl">Booking / ticket link</label><input id="bookingUrl" name="bookingUrl" type="url" placeholder="https://…"></div>
+        </div>
+      </section>
+
+      <section class="form-section" aria-labelledby="organiser-heading">
+        <div class="section-heading">
+          <span class="step">3</span>
+          <div><h2 id="organiser-heading">Organiser details</h2><p>We need a contact in case we have questions about the submission.</p></div>
+        </div>
+        <div class="field-grid">
+          <div class="field"><label for="organiserName">Organiser / organisation name <span class="required">*</span></label><input id="organiserName" name="organiserName" type="text" maxlength="150" required></div>
+          <div class="field"><label for="contactName">Contact person <span class="required">*</span></label><input id="contactName" name="contactName" type="text" maxlength="120" required></div>
+          <div class="field"><label for="email">Email address <span class="required">*</span></label><input id="email" name="email" type="email" maxlength="254" required></div>
+          <div class="field"><label for="phone">Telephone / WhatsApp number</label><input id="phone" name="phone" type="tel" maxlength="40" autocomplete="tel"></div>
+        </div>
+        <div class="field">
+          <label for="website">Organisation website or social page</label>
+          <input id="website" name="website" type="url" placeholder="https://…">
+        </div>
+      </section>
+
+      <section class="form-section" aria-labelledby="media-heading">
+        <div class="section-heading">
+          <span class="step">4</span>
+          <div><h2 id="media-heading">Images and additional information</h2><p>Help us present your event accurately.</p></div>
+        </div>
+        <div class="field">
+          <label for="poster">Event poster / image</label>
+          <input id="poster" name="poster" type="file" accept="image/jpeg,image/png,image/webp">
+          <small>Optional. JPG, PNG or WebP. Maximum file size should be enforced by the server (recommended limit: 5 MB).</small>
+        </div>
+        <div class="field">
+          <label for="notes">Additional information for the editorial team</label>
+          <textarea id="notes" name="notes" rows="3" maxlength="1500" placeholder="Accessibility information, age restrictions, sponsorship details or anything else we should know."></textarea>
+        </div>
+        <div id="paidMediaNote" class="notice" hidden>
+          Paid promotional artwork and any additional advertising deliverables will be confirmed with you after submission. Do not upload material you do not have permission to use.
+        </div>
+      </section>
+
+      <section id="paymentSection" class="form-section" hidden aria-labelledby="payment-heading">
+        <div class="section-heading">
+          <span class="step">5</span>
+          <div><h2 id="payment-heading">Promotion and payment</h2><p>Payment is handled only after the submission has passed the initial review.</p></div>
+        </div>
+        <div class="notice">Submitting this form does not charge you. If your event and package are accepted, Otjiwaṋa Radio will send payment instructions or a secure checkout link. Your listing will only proceed to publication after payment is verified and final editorial approval is granted.</div>
+        <label class="check-line"><input id="paymentTerms" name="paymentTerms" type="checkbox"> I understand that this is a request for a paid promotion and that payment is not taken through this demonstration form.</label>
+      </section>
+
+      <section class="form-section" aria-labelledby="declarations-heading">
+        <div class="section-heading">
+          <span class="step">6</span>
+          <div><h2 id="declarations-heading">Review and submit</h2><p>Please confirm the information and permissions below.</p></div>
+        </div>
+        <label class="check-line"><input id="accuracy" name="accuracy" type="checkbox" required> I confirm that the information supplied is accurate and that I am authorised to submit this event. <span class="required">*</span></label>
+        <label class="check-line"><input id="permission" name="permission" type="checkbox" required> I have permission to submit the text, images, logos and links supplied, and grant Otjiwaṋa Radio permission to use them to display and promote this listing. <span class="required">*</span></label>
+        <label class="check-line"><input id="terms" name="terms" type="checkbox" required> I agree that the listing is subject to editorial review, the station's listing rules and removal if information is inaccurate or inappropriate. <span class="required">*</span></label>
+        <label class="check-line"><input id="privacy" name="privacy" type="checkbox" required> I have read the <a href="/privacy.html" target="_blank" rel="noopener">Privacy Notice</a> and understand how my submission details will be used. <span class="required">*</span></label>
+        <p class="privacy-note">Your contact details are for submission administration and will not be displayed publicly. Do not include sensitive personal information in the description.</p>
+      </section>
+
+      <div class="form-actions">
+        <button class="button button-primary" type="submit">Submit event for review</button>
+        <button class="button button-secondary" type="reset">Clear form</button>
+      </div>
+      <p id="formMessage" class="form-message" role="status" aria-live="polite"></p>
+      <p class="demo-warning">Prototype only: this form validates entries in your browser. It does not upload files, store submissions, send emails or process payments until connected to a secure backend.</p>
+    </form>
+  </main>
+</body>
+</html>

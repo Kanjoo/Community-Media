@@ -1,0 +1,24 @@
+/* Otjiwaṋa Radio – Listener message form */
+:root{--ink:#202a30;--muted:#66747b;--line:#dce4e3;--paper:#fff;--page:#f3f6f5;--brand:#176b59;--brand-hover:#105344;--soft:#eaf4f0;--danger:#a52a2a;font-family:Lato,Arial,sans-serif}
+*{box-sizing:border-box}body{margin:0;background:var(--page);color:var(--ink);line-height:1.55}
+.page{width:min(660px,calc(100% - 30px));margin:34px auto 50px}.page-header{margin-bottom:22px}
+.back-link,.text-button{color:var(--brand);text-decoration:none;font-weight:700}.back-link{display:inline-block;margin-bottom:24px;font-size:.9rem}
+.eyebrow{margin:0 0 5px;color:var(--brand);text-transform:uppercase;letter-spacing:.11em;font-size:.74rem;font-weight:800}
+h1{margin:0 0 7px;font-size:clamp(2rem,6vw,2.7rem);line-height:1.12}.intro{margin:0;color:var(--muted)}
+.panel{padding:clamp(19px,4vw,30px);background:var(--paper);border:1px solid var(--line);border-radius:16px;box-shadow:0 10px 30px rgba(30,55,48,.055)}
+h2{margin:0 0 17px;font-size:1.28rem}.choice-list{display:grid;gap:10px}
+.choice{display:grid;grid-template-columns:42px 1fr 16px;gap:12px;align-items:center;width:100%;padding:14px;text-align:left;color:var(--ink);background:#fff;border:1px solid var(--line);border-radius:11px;cursor:pointer;font:inherit;transition:border-color .15s,background .15s}
+.choice:hover,.choice:focus-visible{border-color:var(--brand);background:#f8fbfa;outline:none}.choice-icon{display:grid;place-items:center;width:40px;height:40px;background:var(--soft);border-radius:10px;font-size:1.25rem}
+.choice strong,.choice small{display:block}.choice strong{font-size:.98rem}.choice small{margin-top:2px;color:var(--muted);font-size:.83rem}.chevron{color:var(--brand);font-size:1.5rem}
+.privacy-hint{margin:17px 0 0;color:var(--muted);font-size:.82rem}.text-button{display:inline-block;margin:0 0 20px;padding:0;border:0;background:none;font:inherit;cursor:pointer}
+.form-title{margin-bottom:18px}.form-title h2{margin-bottom:3px}.form-description{margin:0;color:var(--muted);font-size:.9rem}
+.field{margin:16px 0}.field label{display:block;margin-bottom:6px;font-size:.9rem;font-weight:700}.optional{color:var(--muted);font-size:.82rem;font-weight:400}.required{color:var(--danger)}
+input:not([type=checkbox]):not([type=hidden]),textarea{display:block;width:100%;padding:12px 13px;border:1px solid #cbd5d5;border-radius:9px;background:#fff;color:var(--ink);font:inherit}
+input:focus,textarea:focus{outline:3px solid rgba(23,107,89,.14);border-color:var(--brand)}textarea{resize:vertical;min-height:125px}
+.field-meta{display:flex;justify-content:space-between;gap:10px;margin-top:5px;color:var(--muted);font-size:.77rem}
+.consent{display:flex;align-items:flex-start;gap:10px;margin:18px 0;color:var(--muted);font-size:.83rem}.consent input{flex:0 0 auto;margin-top:4px;accent-color:var(--brand)}
+.submit-button{width:100%;padding:13px 18px;border:0;border-radius:9px;color:white;background:var(--brand);font:inherit;font-weight:800;cursor:pointer}.submit-button:hover{background:var(--brand-hover)}
+.submit-button:focus-visible{outline:3px solid rgba(23,107,89,.25);outline-offset:2px}.feedback{min-height:1.3em;margin:12px 0 0;font-size:.88rem;font-weight:700}
+.feedback.error{color:var(--danger)}.feedback.success{color:var(--brand)}.page-footer{margin:14px 4px 0;color:var(--muted);font-size:.78rem}
+.honeypot{position:absolute!important;left:-10000px!important;width:1px!important;height:1px!important;overflow:hidden!important}[hidden]{display:none!important}
+@media(max-width:480px){.page{margin-top:20px}.choice{grid-template-columns:38px 1fr 12px;gap:9px;padding:12px 10px}.choice-icon{width:36px;height:36px}}

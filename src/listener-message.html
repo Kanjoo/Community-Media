@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Send a message, music request, dedication or community announcement to Otjiwaṋa Radio.">
+<title>Listener's Message | Otjiwaṋa Radio</title>
+<link rel="stylesheet" href="./style/listener-message.css">
+<script src="./scripts/listener-message.js" defer></script>
+</head>
+<body>
+<main class="page">
+<header class="page-header">
+<a class="back-link" href="./index.html">← Otjiwaṋa Radio</a><p class="eyebrow">Listener participation</p>
+<h1>Send a message</h1><p class="intro">We would love to hear from you. Choose what you would like to send.</p>
+</header>
+<section id="choiceView" class="panel" aria-labelledby="choiceHeading">
+<h2 id="choiceHeading">What would you like to send?</h2>
+<div class="choice-list" role="group" aria-label="Choose a message type">
+<button class="choice" type="button" data-type="message"><span class="choice-icon">💬</span><span><strong>General message</strong><small>Share a thought or say hello to the station.</small></span><span class="chevron">›</span></button>
+<button class="choice" type="button" data-type="request"><span class="choice-icon">🎵</span><span><strong>Music request</strong><small>Suggest a song for the station to play.</small></span><span class="chevron">›</span></button>
+<button class="choice" type="button" data-type="dedication"><span class="choice-icon">❤️</span><span><strong>Dedication</strong><small>Dedicate a song or send someone a greeting.</small></span><span class="chevron">›</span></button>
+<button class="choice" type="button" data-type="announcement"><span class="choice-icon">📣</span><span><strong>Community announcement</strong><small>Tell the community about something important.</small></span><span class="chevron">›</span></button>
+</div>
+<p class="privacy-hint">No account is needed. Messages are checked by the station team before they appear publicly or are considered for broadcast.</p>
+</section>
+
+<section id="formView" class="panel" hidden aria-labelledby="formHeading">
+<button id="changeType" class="text-button" type="button">← Change message type</button>
+<div class="form-title"><p id="selectedLabel" class="eyebrow"></p><h2 id="formHeading">Your message</h2><p id="formDescription" class="form-description"></p></div>
+<form id="listenerForm" novalidate>
+<input type="hidden" id="messageType" name="messageType">
+<div class="field"><label for="displayName">Your name or nickname <span class="optional">(optional)</span></label><input id="displayName" name="displayName" type="text" maxlength="50" autocomplete="nickname" placeholder="How should we address you?"></div>
+
+<div id="songFields" hidden>
+<div class="field"><label for="songTitle">Song title <span class="required">*</span></label><input id="songTitle" name="songTitle" type="text" maxlength="120" placeholder="Name of the song"></div>
+<div class="field"><label for="artist">Artist <span class="optional">(if known)</span></label><input id="artist" name="artist" type="text" maxlength="100" placeholder="Artist or group"></div>
+</div>
+<div id="dedicationFields" hidden>
+<div class="field"><label for="recipient">Who is this dedication for? <span class="required">*</span></label><input id="recipient" name="recipient" type="text" maxlength="100" placeholder="Name of the person or group"></div>
+<div class="field"><label for="dedicationSong">Song title <span class="optional">(optional)</span></label><input id="dedicationSong" name="dedicationSong" type="text" maxlength="120" placeholder="Song you would like to dedicate"></div>
+</div>
+<div id="announcementFields" hidden>
+<div class="field"><label for="announcementTitle">Announcement heading <span class="required">*</span></label><input id="announcementTitle" name="announcementTitle" type="text" maxlength="100" placeholder="A short title"></div>
+<div class="field"><label for="announcementDate">Date of event or activity <span class="optional">(optional)</span></label><input id="announcementDate" name="announcementDate" type="date"></div>
+<div class="field"><label for="announcementLocation">Location <span class="optional">(optional)</span></label><input id="announcementLocation" name="announcementLocation" type="text" maxlength="120" placeholder="Town, venue or community"></div>
+</div>
+
+<div class="field"><label id="messageLabel" for="messageText">Your message <span class="required">*</span></label><textarea id="messageText" name="messageText" rows="5" maxlength="600" required placeholder="Write your message here…"></textarea><div class="field-meta"><span>Keep it friendly and respectful.</span><span id="characterCount">0 / 600</span></div></div>
+<div class="field"><label for="contactEmail">Email address <span class="optional">(optional)</span></label><input id="contactEmail" name="contactEmail" type="email" maxlength="254" autocomplete="email" placeholder="Only if the station needs to contact you"></div>
+<label class="consent"><input id="approval" name="approval" type="checkbox" required><span>I understand that my submission will be reviewed by the station team and may be edited or declined before publication or broadcast.</span></label>
+<label class="honeypot" aria-hidden="true">Leave this field empty<input name="website_check" type="text" tabindex="-1" autocomplete="off"></label>
+<button class="submit-button" type="submit">Send to the station</button><p id="formFeedback" class="feedback" role="status" aria-live="polite"></p>
+</form>
+</section>
+<footer class="page-footer"><p>Please do not include private, sensitive or confidential information. Submissions are moderated and are not guaranteed to be broadcast or published.</p></footer>
+</main>
+</body></html>
